@@ -113,6 +113,17 @@ export const tools = [
 
 export const projects = [
   {
+    id: 11,
+    title: "TAPPYARD – Instant Browser Games",
+    description: "An instant-play HTML5 browser gaming portal featuring 16 original games built with Next.js, React, HTML5 2D Canvas, Phaser, Three.js WebGL, and Web Audio API. Offers zero-download gameplay across desktop and mobile with daily challenges, unified diamond rewards, personal best tracking, and optional Google sign-in sync.",
+    technologies: ["Next.js", "React", "Three.js", "HTML5 Canvas"],
+    icon: "fas fa-gamepad",
+    color: "from-purple-600 to-indigo-700",
+    liveDemo: "https://tappyard.com",
+    github: "#",
+    image: "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=500&h=300&fit=crop&crop=entropy&auto=format&q=80"
+  },
+  {
     id: 1,
     title: "Zerquon – AI Brand Visibility",
     description: "A Next.js full-stack platform with payment gateway integration that helps businesses track how often their brand appears in AI-generated responses from ChatGPT, Gemini, Claude, and Meta AI. Provides AI visibility scores, competitor analysis, content gap identification, and actionable insights to boost discoverability in the era of AI-powered search.",
